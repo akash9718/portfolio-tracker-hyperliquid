@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.navbar {
+  width: 100%;
+  padding: 10px 20px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
